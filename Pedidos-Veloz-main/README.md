@@ -59,4 +59,4 @@ docker compose up --build
 
 ---
 ## 📽️ Vídeo Pitch
-https://youtu.be/V9RjjDb82kM
+
